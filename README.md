@@ -42,3 +42,24 @@ Python, pandas, NumPy, SciPy, Matplotlib e Seaborn.
 ## Autor
 
 Marcio Ferreira dos Santos Junior
+
+## Parte 2 - Aprendizado de Máquina (AOP2)
+
+Notebook: [`parte2/MarcioJr_PARTE_2.ipynb`](parte2/MarcioJr_PARTE_2.ipynb) | PDF: [`parte2/MarcioJr_AOP2.pdf`](parte2/MarcioJr_AOP2.pdf) | Vídeo: [https://youtu.be/hk8S5ZrBjZY]
+
+Três modelos de Machine Learning (scikit-learn) treinados na amostra ideal da Parte 1 (40.000 clientes por tipo de conta, divididos em 70% treino, 15% validação e 15% teste) e conferidos numa amostra aleatória de 40.000 clientes da população.
+
+| Modelo | O que faz | Resultado principal |
+|---|---|---|
+| Regressão (Regressão Linear) | prevê o gasto de cada nota fiscal | R² de 0,69 no teste e 0,74 na população |
+| Clusterização (K-Means, k = 4) | descobre perfis de cliente por renda e gasto | silhueta de 0,56 no teste e 0,65 na população |
+| Classificação (Árvore de Decisão) | prevê o tipo da conta | acurácia de 92,2% no teste e 92,45% na população |
+
+Principais achados:
+- A renda é, na prática, a única variável que importa nos três modelos.
+- O gasto de cada nota é a renda multiplicada por uma taxa (4% a 18%) que nenhuma variável da base explica, e por isso o R² da regressão para em ~0,69.
+- O UWine tem 4 perfis de cliente, e o PRIME se divide em dois comportamentos (gasto de ~8% e de ~15% da renda).
+
+Como reproduzir: baixe a base `table45.csv` (fornecida na disciplina; não está no repositório por causa do tamanho), abra o notebook no Google Colab, envie o CSV e use "Ambiente de execução > Executar tudo".
+
+Tecnologias: Python, pandas, NumPy, SciPy, scikit-learn, Matplotlib e Seaborn.
